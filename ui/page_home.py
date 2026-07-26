@@ -11,7 +11,7 @@ from ui.utils import ensure_dataset_loaded, require_dataset
 
 def render_home():
     """Render the Home page with introduction and quick stats."""
-    st.markdown('<p class="main-header">Fake Job Listing Detection System</p>', unsafe_allow_html=True)
+    st.markdown('<p class="main-header">Fake Job Listing Detection Dashboard</p>', unsafe_allow_html=True)
     st.markdown(
         '<p class="sub-header">AI-Powered Fraud Detection using Machine Learning & NLP</p>',
         unsafe_allow_html=True,
