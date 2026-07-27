@@ -6,7 +6,7 @@ A professional, interactive **Streamlit dashboard** for detecting fraudulent job
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.3+-orange.svg)
 
-## Project Overview
+## Project Overview-updated
 
 This university Data Science project analyzes job advertisements and predicts whether listings are **Genuine** or **Fraudulent/Fake**. It detects suspicious indicators including:
 
