@@ -16,7 +16,7 @@ Using Machine Learning and NLP
 
 ## Slide 2: Problem Statement
 
-- Online job scams are increasing globally
+- Online job scams are increasing worldwide
 - Fraudsters use fake postings to collect fees and personal data
 - Manual detection is slow and inconsistent
 - **Need:** Automated AI system to flag suspicious listings
