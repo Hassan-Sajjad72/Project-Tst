@@ -85,7 +85,7 @@ with st.sidebar:
         "ML + NLP Dashboard"
     )
     st.markdown("---")
-    st.caption("Release canary: supervised-v1-2026-07-27")
+    st.caption("Release canary: normal-ui-v8-2026-07-28")
     st.caption("© 2026 | Streamlit + Scikit-learn")
 
 # Render selected page
