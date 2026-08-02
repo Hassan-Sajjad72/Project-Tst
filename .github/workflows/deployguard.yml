@@ -2,10 +2,26 @@ name: DeployGuard
 on:
   workflow_dispatch:
     inputs:
-      deployment_operation_id:
-        required: false
-        type: string
+      deployment_operation_id: { required: true, type: string }
+      project_id: { required: true, type: string }
+      aws_region: { required: true, type: string }
+      aws_role_arn: { required: true, type: string }
+      vpc_id: { required: true, type: string }
+      public_subnet_ids: { required: true, type: string }
+      app_port: { required: true, type: string }
+      health_check_path: { required: true, type: string }
+permissions:
+  contents: read
+  id-token: write
 jobs:
   deploy:
-    uses: deployguard/deployguard/.github/workflows/deploy.yml@v1
-    secrets: inherit
+    uses: Hassan-Sajjad72/Deploy-Guard-dev/.github/workflows/deployguard-reusable.yml@ab17364c3b7cb35066dfd1444bbb56b0099bb2ae
+    with:
+      deployment_operation_id: ${{ inputs.deployment_operation_id }}
+      project_id: ${{ inputs.project_id }}
+      aws_region: ${{ inputs.aws_region }}
+      aws_role_arn: ${{ inputs.aws_role_arn }}
+      vpc_id: ${{ inputs.vpc_id }}
+      public_subnet_ids: ${{ inputs.public_subnet_ids }}
+      app_port: ${{ fromJSON(inputs.app_port) }}
+      health_check_path: ${{ inputs.health_check_path }}
