@@ -2,6 +2,7 @@ name: DeployGuard
 on:
   workflow_dispatch:
     inputs:
+      deployment_action: { required: true, type: string }
       deployment_operation_id: { required: true, type: string }
       project_id: { required: true, type: string }
       aws_region: { required: true, type: string }
@@ -16,8 +17,9 @@ permissions:
   id-token: write
 jobs:
   deploy:
-    uses: Hassan-Sajjad72/Deploy-Guard-dev/.github/workflows/deployguard-reusable.yml@98335060f116cd52c3a1eeb65d445c3754f15c6b
+    uses: Hassan-Sajjad72/Deploy-Guard-dev/.github/workflows/deployguard-reusable.yml@a55a2a8d1a8d28731520d38cad35e28d09cdc14d
     with:
+      deployment_action: ${{ inputs.deployment_action }}
       deployment_operation_id: ${{ inputs.deployment_operation_id }}
       project_id: ${{ inputs.project_id }}
       aws_region: ${{ inputs.aws_region }}
