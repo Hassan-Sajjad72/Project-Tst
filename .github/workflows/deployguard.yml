@@ -15,7 +15,7 @@ permissions:
   id-token: write
 jobs:
   deploy:
-    uses: Hassan-Sajjad72/Deploy-Guard-dev/.github/workflows/deployguard-reusable.yml@ab17364c3b7cb35066dfd1444bbb56b0099bb2ae
+    uses: Hassan-Sajjad72/Deploy-Guard-dev/.github/workflows/deployguard-reusable.yml@c9731f5f97c93e1168d91b99733435d84a2794a0
     with:
       deployment_operation_id: ${{ inputs.deployment_operation_id }}
       project_id: ${{ inputs.project_id }}
