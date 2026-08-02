@@ -1,0 +1,11 @@
+name: DeployGuard
+on:
+  workflow_dispatch:
+    inputs:
+      deployment_operation_id:
+        required: false
+        type: string
+jobs:
+  deploy:
+    uses: deployguard/deployguard/.github/workflows/deploy.yml@v1
+    secrets: inherit
