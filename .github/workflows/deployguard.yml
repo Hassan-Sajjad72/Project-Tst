@@ -10,12 +10,13 @@ on:
       public_subnet_ids: { required: true, type: string }
       app_port: { required: true, type: string }
       health_check_path: { required: true, type: string }
+      terraform_state_bucket: { required: true, type: string }
 permissions:
   contents: read
   id-token: write
 jobs:
   deploy:
-    uses: Hassan-Sajjad72/Deploy-Guard-dev/.github/workflows/deployguard-reusable.yml@c9731f5f97c93e1168d91b99733435d84a2794a0
+    uses: Hassan-Sajjad72/Deploy-Guard-dev/.github/workflows/deployguard-reusable.yml@d16c8c8bedd2625d3d5c226fb8875376e97acc1d
     with:
       deployment_operation_id: ${{ inputs.deployment_operation_id }}
       project_id: ${{ inputs.project_id }}
@@ -25,3 +26,4 @@ jobs:
       public_subnet_ids: ${{ inputs.public_subnet_ids }}
       app_port: ${{ fromJSON(inputs.app_port) }}
       health_check_path: ${{ inputs.health_check_path }}
+      terraform_state_bucket: ${{ inputs.terraform_state_bucket }}
